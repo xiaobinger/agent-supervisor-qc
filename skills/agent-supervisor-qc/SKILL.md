@@ -1,6 +1,7 @@
 ---
 name: agent-supervisor-qc
 description: Supervisor/QC agent protocol for reviewing another AI agent's work through a structured verdict loop — approve, rework with enforced itemized feedback, or escalate to humans. Use when acting as a quality supervisor over an executor agent, building executor–supervisor collaboration loops, gating risky/irreversible tool actions, evaluating stuck or timed-out AI tasks, or verifying that rework feedback was actually implemented item by item.
+author: xiaobinger
 ---
 
 # Agent Supervisor / QC Loop
